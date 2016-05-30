@@ -1,32 +1,32 @@
-# **v1.5.5*
+# **v1.5.5**
 
 **29.05.2016**
 
-*Testy niezawodności
+* Testy niezawodności
 
 # **v1.5.4**
 
 **16.05.2016**
 
-*Dodanie nowej aktywności Listy "To do"
+* Dodanie nowej aktywności Listy "To do"
 
 # **v1.5.3**
 
 **10.05.2016**
 
-*Umożliwienie w aktywnościach zapisu informacji na telefonie.
+* Umożliwienie w aktywnościach zapisu informacji na telefonie.
 
 # **v1.5.2**
 
 **28.04.2016**
 
-*Dopracowanie widoku kalendarze
+* Dopracowanie widoku kalendarze
 
 # **v1.5.1**
 
 **15.04.2016**
 
-*Zrobienie widgetu (nie do końca działa)
+* Zrobienie widgetu (nie do końca działa)
 
 # **v1.5.0**
 
