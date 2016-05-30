@@ -1,22 +1,22 @@
-# **v1.5.1*
+# **v1.5.5*
 
 **29.05.2016**
 
 *Testy niezawodności
 
-# **v1.5.3**
+# **v1.5.4**
 
 **16.05.2016**
 
 *Dodanie nowej aktywności Listy "To do"
 
-# **v1.5.2**
+# **v1.5.3**
 
 **10.05.2016**
 
 *Umożliwienie w aktywnościach zapisu informacji na telefonie.
 
-# **v1.5.1**
+# **v1.5.2**
 
 **28.04.2016**
 
