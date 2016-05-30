@@ -16,7 +16,7 @@
 
 *Umożliwienie w aktywnościach zapisu informacji na telefonie.
 
-# **v1.5.1*
+# **v1.5.1**
 
 **28.04.2016**
 
