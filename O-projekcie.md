@@ -1,0 +1,1 @@
+Aplikacja będzie umożliwiać zarejestrowanym użytkownikom tworzenie swojego planu dnia, listy zakupów, gromadzeniu wizytówek kontaktowych oraz listy rzeczy do zrobienia.
